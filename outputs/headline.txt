@@ -1,0 +1,1 @@
+Do not roll out yet: the simplified onboarding screen lifted conversion from 10.5% to 13.8% (+3.3 points, p = 0.0061), worth about 26 extra users a month.
